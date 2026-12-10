@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Totaux du jour - Fort Henry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Totaux du jour</h1>
+    <p id="date"></p>
+  </header>
+
+  <main>
+    <div class="date-picker">
+      <label for="date-input">Date :</label>
+      <input type="date" id="date-input" />
+    </div>
+
+    <table class="totals-table">
+      <thead>
+        <tr><th>Activité</th><th>Visiteurs</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+      <tfoot>
+        <tr><th>Total</th><th id="grand-total">0</th></tr>
+      </tfoot>
+    </table>
+
+    <p id="message" class="message" role="status"></p>
+
+    <nav><a href="index.html">Retour au compteur</a></nav>
+  </main>
+
+  <script src="totals.js"></script>
+</body>
+</html>

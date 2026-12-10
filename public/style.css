@@ -89,3 +89,43 @@ nav {
   text-align: center;
   margin-top: 1.5rem;
 }
+
+.date-picker {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.date-picker input {
+  font-size: 1rem;
+  padding: 0.4rem;
+}
+
+.totals-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.totals-table th,
+.totals-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e8d9c4;
+}
+
+.totals-table th:last-child,
+.totals-table td:last-child {
+  text-align: right;
+}
+
+.totals-table thead th {
+  background: #5a2a27;
+  color: white;
+}
+
+.totals-table tfoot th {
+  font-size: 1.2rem;
+  background: #e8d9c4;
+}
