@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compteur de visiteurs - Fort Henry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Compteur de visiteurs</h1>
+    <p>Choisis la taille du groupe, puis touche l'activité.</p>
+  </header>
+
+  <main>
+    <div class="group-size">
+      <button id="minus" type="button" aria-label="Diminuer">−</button>
+      <span id="size">1</span>
+      <button id="plus" type="button" aria-label="Augmenter">+</button>
+      <label>visiteur(s)</label>
+    </div>
+
+    <div id="activities" class="activities"></div>
+
+    <p id="message" class="message" role="status"></p>
+
+    <nav><a href="totals.html">Voir les totaux du jour</a></nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
